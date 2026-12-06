@@ -1,0 +1,12 @@
+# NixOS device specific files
+hardware-configuration.nix
+flake.lock
+
+# Sensitive files
+*.key
+*.pem
+.env
+.env.*
+
+# Editor swap files
+*.swp
